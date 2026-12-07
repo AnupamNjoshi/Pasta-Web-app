@@ -1,0 +1,6 @@
+{
+  "name": "VOLTA — Modern Italian Pasta",
+  "description": "Six plates. Six worlds. Modern editorial Italian pasta kitchen featuring interactive dish worlds, Tartufo spotlight, and the rotating La Tavola tasting table.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
